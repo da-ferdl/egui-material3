@@ -3,8 +3,8 @@
 use eframe::egui::{self, Color32};
 use egui_file_dialog::FileDialog;
 use egui_material3::theme::{
-    load_fonts, load_themes, setup_google_fonts, setup_local_fonts,
-    setup_local_fonts_from_bytes, setup_local_theme,
+    load_fonts, load_themes, setup_google_fonts, setup_local_fonts, setup_local_fonts_from_bytes,
+    setup_local_theme,
 };
 use egui_material3::*;
 use std::collections::HashMap;
@@ -72,7 +72,7 @@ fn main() -> Result<(), eframe::Error> {
             );
             setup_local_fonts_from_bytes(
                 "Nanum Gothic",
-                include_bytes!("../../resources/nanum-gothic.ttf"),
+                include_bytes!("../package/resources/NanumGothic-Regular.ttf"),
             );
             // Prepare Google Sans Code font for Material Design (default)
             setup_google_fonts(Some("Google Sans Code"));
